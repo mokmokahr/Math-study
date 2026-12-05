@@ -10,4 +10,4 @@ Personal study notes organized by subject and concept.
 
 - [Number Theory](./concepts/number.md)  
   - [Euclidean Algorithm](./concepts/number/euclidean-algorithm.md)
-  - [Seive of Eratosthenes](./concepts/number/seive-of-eratosthenes.md)
+  - [Sieve of Eratosthenes](./concepts/number/sieve-of-eratosthenes.md)

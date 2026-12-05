@@ -25,13 +25,14 @@ Let consider the problem that needs to find all prime numbers between 1 to N
     - 3 -> multiple of 3: [9,15]
         - remove multiple of 3
         - [2,3,5,7,11,13]
+
+- We don't have to search 1 to end.  
+- We can find this more efficiently by searching until just root of the max element.
+ - If max number is 16 in this array, we don't have to search more than 4.
     - 5 -> multiple of 5: only 5
-    - 7 -> multiple of 10: only 7
+    - 7 -> multiple of 7: only 7
     - 11 -> multiple of 11: only 11
     - 13 -> multiple of 13: only 13
 
-=> Prime numbers: [5,7,11,13]
+=> Prime numbers: [2,3,5,7,11,13]
 
-- But we don't have to search 1 to end.  
-- We can find this more efficiently by searching until just root of the max element.
-- If max number is 16 in this array, we don't have to search more than 4.

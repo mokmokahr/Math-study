@@ -10,3 +10,4 @@ Personal study notes organized by subject and concept.
 
 - [Number Theory](./concepts/number.md)
   -[Divisor Enumeration](./concepts/number/divisor-enumeration.md)
+  -[Sieve of Eratosthenes](./concepts/number/seive-of-eratosthenes.md)

@@ -1,0 +1,21 @@
+{
+  "Concept note": {
+    "scope": "markdown",
+    "prefix": "concept-note",
+    "isFileTemplate": true,
+    "body": [
+      "[← Number Theory](../number.md)",
+      "",
+      "# ${TM_FILENAME_BASE/(^|-)([a-z])/${1:+ }${2:/upcase}/g}",
+      "",
+      "## Key idea",
+      "",
+      "${1:Explain the main idea.}",
+      "",
+      "## Example",
+      "",
+      "${2:Add a short example if useful.}"
+    ],
+    "description": "Insert a short Number Theory concept note"
+  }
+}

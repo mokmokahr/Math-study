@@ -8,6 +8,5 @@ Personal study notes organized by subject and concept.
   - [Orthogonal Projection](./concepts/linalg/orthogonal-projection.md)
   - [Eigenvalues and Eigenvectors](./concepts/linalg/eigenvalues.md) — study outline
 
-- [Number Theory](./concepts/number.md)
-  -[Divisor Enumeration](./concepts/number/divisor-enumeration.md)
-  -[Sieve of Eratosthenes](./concepts/number/seive-of-eratosthenes.md)
+- [Number Theory](./concepts/number.md)  
+  - [Euclidean Algorithm](./concepts/number/euclidean-algorithm.md)
